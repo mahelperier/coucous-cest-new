@@ -1,0 +1,87 @@
+/* ===================================================================
+   REPORTAGES (ÉVÉNEMENTS PASSÉS)
+   -------------------------------------------------------------------
+   Les événements s'affichent du plus récent au plus ancien, trié
+   automatiquement grâce au champ "date".
+
+   POUR AJOUTER UN REPORTAGE : copie un bloc { ... }, colle-le dans la
+   liste et change les infos. Virgule entre chaque bloc.
+
+   - titre  : le nom de l'événement.
+   - date   : au format "AAAA-MM-JJ" (sert au tri). Si tu ne connais
+              que le mois, mets le 1er, ex. juin 2026 -> "2026-06-01".
+   - dateTexte : la date telle qu'elle s'affiche, ex. "juin 2026".
+   - dossier : le nom du sous-dossier des photos dans
+               assets/images/reportages/ , ex. "livre-a-vous".
+   - photos  : la liste des noms de fichiers photos (dans ce dossier).
+               Peut être vide [] : le reportage s'affiche quand même.
+   - videos  : la liste des vidéos (voir exemples plus bas).
+               Peut être vide []. Une vidéo peut être :
+                 * un fichier local  :
+                     { fichier: "nom.mp4", apercu: "apercu.jpg" }
+                 * un lien YouTube    :
+                     { youtube: "https://youtu.be/XXXX" }
+               Tu peux ajouter une petite phrase sous la vidéo avec
+               "legende" (optionnel), ex :
+                     { fichier: "nom.mp4", apercu: "apercu.jpg",
+                       legende: "Super ambiance ce jour-là !" }
+
+   ⚠️ Vidéos : GitHub refuse les fichiers de plus de 100 Mo. Pense à
+   compresser les vidéos de téléphone avant de les mettre, ou mets-les
+   sur YouTube et utilise le lien (voir le README).
+   =================================================================== */
+
+const REPORTAGES = [
+  {
+    titre: "Livre à vous",
+    date: "2026-11-17",
+    dateTexte: "17 novembre 2026",
+    dossier: "livre-a-vous",
+    photos: [],      // ex. ["01.jpg", "02.jpg"]
+    videos: []
+  },
+  {
+    titre: "Fête de la musique",
+    date: "2026-06-21",
+    dateTexte: "juin 2026",
+    dossier: "fete-de-la-musique",
+    photos: [],
+    videos: [
+      {
+        fichier: "fete-musique-2026.mp4",
+        apercu: "apercu-video.jpg",
+        legende: "Sous le soleil de juin, on a mis l'ambiance sur la place — merci à tous ceux qui ont dansé avec nous !"
+      }
+    ]
+  },
+  {
+    titre: "Cross de Monteux",
+    date: "2026-06-01",
+    dateTexte: "juin 2026",
+    dossier: "cross-de-monteux",
+    photos: [],
+    videos: []
+  },
+  {
+    titre: "Festival de jazz de Voiron",
+    date: "2026-03-01",
+    dateTexte: "mars 2026",
+    dossier: "festival-jazz-voiron",
+    photos: [],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
+    videos: []       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
+  },
+  {
+    titre: "Café Martel à Voiron",
+    date: "2026-03-21",
+    dateTexte: "mars 2026",
+    dossier: "cafe-martel-voiron",
+    photos: [],
+    videos: [
+      {
+        fichier: "cafe-martel-2026.mp4",
+        apercu: "apercu-video.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }
+    ]
+  }
+];

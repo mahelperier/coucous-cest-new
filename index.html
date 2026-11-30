@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les Coucous c'est New — Groupe New Orleans</title>
+  <meta name="description" content="Les Coucous c'est New, fanfare de style New Orleans née à Voiron : une animation joyeuse et chaleureuse pour vos fêtes, marchés, mariages et événements.">
+
+  <!-- Polices : Abril Fatface (titres) + Mulish (texte), depuis Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ MENU FIXE ============ -->
+  <header class="entete" id="haut">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#haut" class="nav__logo">
+        <!-- Logo du groupe. Il est coloré en CSS (même teinte que le nom).
+             Pour le remplacer : dépose ta nouvelle image dans
+             assets/images/logo/ sous le nom logo.png (fond transparent). -->
+        <span class="nav__logo-img" aria-hidden="true"></span>
+        <span class="nav__nom">Les Coucous c'est New</span>
+      </a>
+
+      <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__liens" id="menu">
+        <li><a href="#groupe">Le groupe</a></li>
+        <li><a href="#musiciens">Les musiciens</a></li>
+        <li><a href="#dates">Prochaines dates</a></li>
+        <li><a href="#reportages">Reportages</a></li>
+        <li><a href="#prive">Événements privés</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ ACCUEIL (HERO) ============ -->
+    <section class="hero" id="accueil">
+      <div class="hero__voile"></div>
+      <div class="hero__contenu">
+        <p class="hero__surtitre">Fanfare de rue · depuis 2010</p>
+        <h1 class="hero__titre">Les&nbsp;Coucous<br>c'est&nbsp;New</h1>
+        <p class="hero__soustitre">Groupe New Orleans</p>
+        <div class="hero__boutons">
+          <a href="#dates" class="bouton bouton--plein">Prochaines dates</a>
+          <a href="#contact" class="bouton bouton--contour">Nous contacter</a>
+        </div>
+      </div>
+      <a href="#groupe" class="hero__fleche" aria-label="Descendre vers la présentation">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ LE GROUPE ============ -->
+    <section class="section section--claire" id="groupe">
+      <div class="conteneur">
+        <h2 class="titre-section">Le groupe</h2>
+        <div class="groupe">
+          <div class="groupe__texte" id="presentation-texte">
+            <!-- Le texte de présentation est injecté depuis data/infos.js -->
+          </div>
+          <figure class="groupe__photo">
+            <img src="assets/images/musiciens/groupe.jpg"
+                 alt="Les musiciens des Coucous c'est New réunis en photo de groupe"
+                 loading="lazy"
+                 data-fallback="groupe"
+                 data-label="Photo de groupe">
+            <figcaption>Les Coucous c'est New</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LES MUSICIENS ============ -->
+    <section class="section section--sombre" id="musiciens">
+      <div class="conteneur">
+        <h2 class="titre-section titre-section--clair">Les musiciens</h2>
+        <p class="section__chapo">Une bande de copains, chacun son instrument.</p>
+        <div class="grille-musiciens" id="grille-musiciens">
+          <!-- Les cartes des musiciens sont générées depuis data/musiciens.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCHAINES DATES ============ -->
+    <section class="section section--claire" id="dates">
+      <div class="conteneur">
+        <h2 class="titre-section">Prochaines dates</h2>
+        <p class="section__chapo">Venez nous voir jouer dans la rue, sur un marché ou à une fête.</p>
+        <div class="liste-dates" id="liste-dates">
+          <!-- Les concerts à venir sont générés depuis data/concerts.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REPORTAGES ============ -->
+    <section class="section section--creme" id="reportages">
+      <div class="conteneur">
+        <h2 class="titre-section">Reportages</h2>
+        <p class="section__chapo">Quelques souvenirs de nos sorties.</p>
+        <div class="liste-reportages" id="liste-reportages">
+          <!-- Les événements passés sont générés depuis data/reportages.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÉVÉNEMENTS PRIVÉS ============ -->
+    <section class="section section--accent" id="prive">
+      <div class="conteneur conteneur--etroit prive">
+        <h2 class="titre-section titre-section--clair">Une fête à animer ?</h2>
+        <p class="prive__texte">
+          On adore mettre l'ambiance ! Les Coucous c'est New viennent jouer pour vos
+          moments à vous : mariages, anniversaires, fêtes de village, marchés,
+          inaugurations ou fêtes d'entreprise. De la musique joyeuse et chaleureuse,
+          pour toutes les générations.
+        </p>
+        <ul class="prive__liste">
+          <li>Mariages</li>
+          <li>Anniversaires</li>
+          <li>Fêtes de village</li>
+          <li>Marchés &amp; inaugurations</li>
+          <li>Fêtes d'entreprise</li>
+        </ul>
+        <a href="#contact" class="bouton bouton--plein bouton--sur-accent">Demander une animation</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--claire" id="contact">
+      <div class="conteneur conteneur--etroit">
+        <h2 class="titre-section">Nous contacter</h2>
+        <p class="section__chapo">Par mail, on vous répond avec plaisir.</p>
+
+        <p class="contact__mail" id="contact-mail">
+          <!-- L'adresse mail (ou le placeholder) est injectée depuis data/infos.js -->
+        </p>
+
+        <!-- Petit formulaire qui construit simplement un lien mailto (aucun serveur). -->
+        <form class="formulaire" id="formulaire" novalidate>
+          <div class="champ">
+            <label for="f-nom">Votre nom</label>
+            <input type="text" id="f-nom" name="nom" autocomplete="name" placeholder="Jeanne Dupont">
+          </div>
+          <div class="champ">
+            <label for="f-type">Type d'événement</label>
+            <select id="f-type" name="type">
+              <option value="">— à préciser —</option>
+              <option>Mariage</option>
+              <option>Anniversaire</option>
+              <option>Fête de village</option>
+              <option>Marché</option>
+              <option>Fête d'entreprise</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="f-date">Date envisagée</label>
+            <input type="date" id="f-date" name="date">
+          </div>
+          <div class="champ champ--large">
+            <label for="f-message">Votre message</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="Dites-nous en quelques mots ce que vous imaginez…"></textarea>
+          </div>
+          <button type="submit" class="bouton bouton--plein">Écrire le mail</button>
+          <p class="formulaire__aide">Ce bouton ouvre votre messagerie avec le message déjà préparé.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="pied" id="pied">
+    <div class="conteneur pied__contenu">
+      <p class="pied__nom">Les Coucous c'est New</p>
+      <p class="pied__mail" id="pied-mail"></p>
+      <ul class="pied__reseaux" id="pied-reseaux" aria-label="Réseaux sociaux">
+        <!-- Les icônes des réseaux n'apparaissent que si un lien est renseigné -->
+      </ul>
+      <p class="pied__copyright">© <span id="annee"></span> Les Coucous c'est New · Fanfare New Orleans</p>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX (visionneuse photo) ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo en grand" hidden>
+    <button class="lightbox__fermer" id="lb-fermer" aria-label="Fermer">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prec" id="lb-prec" aria-label="Photo précédente">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lb-image" src="" alt="">
+      <figcaption id="lb-legende"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--suiv" id="lb-suiv" aria-label="Photo suivante">&#8250;</button>
+  </div>
+
+  <!-- Données du site (modifiables sans toucher au code) -->
+  <script src="data/infos.js"></script>
+  <script src="data/concerts.js"></script>
+  <script src="data/musiciens.js"></script>
+  <script src="data/reportages.js"></script>
+  <!-- Logique du site -->
+  <script src="js/main.js"></script>
+</body>
+</html>

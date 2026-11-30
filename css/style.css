@@ -1,0 +1,592 @@
+/* ====================================================================
+   LES COUCOUS C'EST NEW — FEUILLE DE STYLE
+   ====================================================================
+
+   ┌──────────────────────────────────────────────────────────────┐
+   │  POUR CHANGER LES COULEURS OU LES POLICES, C'EST ICI, ET       │
+   │  SEULEMENT ICI (le bloc :root ci-dessous). Tout le reste du    │
+   │  site utilise ces variables : une seule ligne modifiée et la   │
+   │  couleur change partout.                                        │
+   └──────────────────────────────────────────────────────────────┘
+   ==================================================================== */
+
+:root {
+
+  /* ---- LES 6 COULEURS DU GROUPE (palette "orléans_bruno") ---------- */
+  --couleur-fond-clair:  #FFECD1;   /* crème : fond clair des sections   */
+  --couleur-fond-sombre: #00243D;   /* bleu nuit : hero, pied, sections sombres */
+  --couleur-accent:      #AD2B00;   /* rouge rouille : boutons, appels à l'action */
+  --couleur-cuivre:      #E09F3E;   /* cuivre : titres, filets, accents  */
+  --couleur-orange:      #E37E1F;   /* orange : survols, petits détails  */
+  --couleur-brun-texte:  #632B18;   /* brun foncé : texte sur fond clair */
+
+  /* ---- Variantes pratiques (dérivées des couleurs ci-dessus) ------- */
+  --creme-doux:   #FBF3E6;          /* crème un peu plus pâle            */
+  --sombre-clair: #0a3250;          /* bleu nuit légèrement éclairci     */
+  --texte-sur-sombre: #FFECD1;      /* texte clair posé sur le bleu nuit */
+
+  /* ---- LES POLICES ------------------------------------------------- */
+  --police-titre: 'Abril Fatface', Georgia, serif;   /* titres, nom du groupe */
+  --police-texte: 'Mulish', 'Segoe UI', sans-serif;  /* texte courant         */
+
+  /* ---- Réglages divers -------------------------------------------- */
+  --largeur-max: 1100px;            /* largeur maxi du contenu           */
+  --rayon: 14px;                    /* arrondi des cartes et boutons     */
+  --hauteur-menu: 64px;             /* hauteur du menu fixe              */
+  --ombre: 0 8px 24px rgba(0, 36, 61, 0.12);
+}
+
+/* ====================================================================
+   BASES
+   ==================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: var(--hauteur-menu); }
+
+body {
+  margin: 0;
+  font-family: var(--police-texte);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--couleur-brun-texte);
+  background: var(--couleur-fond-clair);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--couleur-accent); }
+
+h1, h2, h3 { font-family: var(--police-titre); font-weight: 400; line-height: 1.1; }
+
+/* Accessibilité : contour visible au clavier */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--couleur-orange);
+  outline-offset: 2px;
+}
+
+.conteneur { width: 100%; max-width: var(--largeur-max); margin: 0 auto; padding: 0 1.25rem; }
+.conteneur--etroit { max-width: 720px; }
+
+/* ====================================================================
+   BOUTONS
+   ==================================================================== */
+
+.bouton {
+  display: inline-block;
+  font-family: var(--police-texte);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: .01em;
+  text-decoration: none;
+  padding: .85em 1.6em;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform .12s ease, background-color .2s ease, color .2s ease;
+}
+.bouton:hover { transform: translateY(-2px); }
+
+.bouton--plein {
+  background: var(--couleur-accent);
+  color: var(--creme-doux);
+}
+.bouton--plein:hover { background: var(--couleur-orange); }
+
+.bouton--contour {
+  background: transparent;
+  color: var(--couleur-cuivre);
+  border-color: var(--couleur-cuivre);
+}
+.bouton--contour:hover { background: var(--couleur-cuivre); color: var(--couleur-fond-sombre); }
+
+/* Bouton posé sur la section rouge : on inverse pour rester lisible */
+.bouton--sur-accent { background: var(--creme-doux); color: var(--couleur-accent); }
+.bouton--sur-accent:hover { background: var(--couleur-fond-sombre); color: var(--creme-doux); }
+
+/* ====================================================================
+   MENU FIXE
+   ==================================================================== */
+
+.entete {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--hauteur-menu);
+  background: var(--couleur-fond-sombre);
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0, 36, 61, 0.25);
+}
+.nav {
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+  height: 100%;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav__logo {
+  display: flex; align-items: center; gap: .5rem;
+  text-decoration: none;
+  color: var(--texte-sur-sombre);
+}
+/* Le logo prend la même couleur que le nom (--couleur-cuivre) grâce à un
+   masque : il matchera toujours, même si tu changes la palette plus tard. */
+.nav__logo-img {
+  display: block;
+  height: 38px;
+  aspect-ratio: 182 / 220;
+  background-color: var(--couleur-cuivre);
+  -webkit-mask: url("../assets/images/logo/logo.png") center / contain no-repeat;
+          mask: url("../assets/images/logo/logo.png") center / contain no-repeat;
+}
+.nav__nom {
+  font-family: var(--police-titre);
+  font-size: 1.15rem;
+  color: var(--couleur-cuivre);
+  white-space: nowrap;
+}
+
+.nav__liens { list-style: none; display: flex; align-items: center; gap: 1.4rem; margin: 0; padding: 0; }
+.nav__liens a {
+  color: var(--texte-sur-sombre);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .98rem;
+  padding: .3em 0;
+  border-bottom: 2px solid transparent;
+  transition: color .15s ease, border-color .15s ease;
+}
+.nav__liens a:hover { color: var(--couleur-cuivre); border-color: var(--couleur-cuivre); }
+.nav__cta {
+  background: var(--couleur-accent);
+  color: var(--creme-doux) !important;
+  padding: .5em 1.1em !important;
+  border-radius: 999px;
+  border-bottom: none !important;
+}
+.nav__cta:hover { background: var(--couleur-orange); }
+
+/* Bouton hamburger (mobile) */
+.nav__burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px; height: 44px;
+  background: none; border: none; cursor: pointer; padding: 8px;
+}
+.nav__burger span {
+  display: block; height: 3px; border-radius: 2px;
+  background: var(--couleur-cuivre);
+  transition: transform .25s ease, opacity .25s ease;
+}
+.nav__burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.nav__burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.nav__burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* ====================================================================
+   HERO (ACCUEIL)
+   ==================================================================== */
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--hauteur-menu) 1.25rem 3rem;
+  /* Photo de fond + dégradé de secours (si la photo manque, le site ne casse pas) */
+  background-color: var(--couleur-fond-sombre);
+  background-image:
+    linear-gradient(160deg, rgba(0,36,61,.55), rgba(99,43,24,.65)),
+    url("../assets/images/fond/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+/* Voile de couleur par-dessus la photo, pour garder le texte lisible
+   quelle que soit la photo mise plus tard. */
+.hero__voile {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,36,61,.35) 0%, rgba(0,36,61,.72) 100%);
+}
+.hero__contenu { position: relative; z-index: 2; max-width: 760px; }
+.hero__surtitre {
+  color: var(--couleur-cuivre);
+  text-transform: uppercase;
+  letter-spacing: .25em;
+  font-weight: 700;
+  font-size: .82rem;
+  margin: 0 0 1rem;
+}
+.hero__titre {
+  color: var(--creme-doux);
+  font-size: clamp(3rem, 12vw, 6.5rem);
+  margin: 0;
+  text-shadow: 0 3px 18px rgba(0,0,0,.4);
+  cursor: default;
+  /* Au survol, le titre vire en douceur vers le doré */
+  transition: color 0.6s ease;
+}
+.hero__titre:hover {
+  color: var(--couleur-cuivre);
+}
+/* Respecte les personnes qui préfèrent moins d'animations */
+@media (prefers-reduced-motion: reduce) {
+  .hero__titre { transition: none; }
+}
+.hero__soustitre {
+  color: var(--couleur-cuivre);
+  font-family: var(--police-titre);
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  margin: .4rem 0 2rem;
+}
+.hero__boutons { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+
+.hero__fleche {
+  position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%);
+  z-index: 2; width: 28px; height: 28px;
+}
+.hero__fleche span {
+  display: block; width: 18px; height: 18px; margin: 0 auto;
+  border-right: 3px solid var(--couleur-cuivre);
+  border-bottom: 3px solid var(--couleur-cuivre);
+  transform: rotate(45deg);
+  animation: rebond 1.8s infinite;
+}
+@keyframes rebond { 0%,100%{ transform: rotate(45deg) translate(0,0);} 50%{ transform: rotate(45deg) translate(5px,5px);} }
+
+/* ====================================================================
+   SECTIONS (gabarit commun)
+   ==================================================================== */
+
+.section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
+.section--claire { background: var(--couleur-fond-clair); color: var(--couleur-brun-texte); }
+.section--creme  { background: var(--creme-doux); color: var(--couleur-brun-texte); }
+.section--sombre { background: var(--couleur-fond-sombre); color: var(--texte-sur-sombre); }
+.section--accent { background: var(--couleur-accent); color: var(--creme-doux); }
+
+.titre-section {
+  font-size: clamp(2.1rem, 6vw, 3.2rem);
+  color: var(--couleur-accent);
+  margin: 0 0 .3rem;
+  text-align: center;
+}
+.titre-section--clair { color: var(--couleur-cuivre); }
+/* Petit trait cuivre décoratif sous les titres */
+.titre-section::after {
+  content: ""; display: block;
+  width: 64px; height: 4px; border-radius: 2px;
+  background: var(--couleur-cuivre);
+  margin: .8rem auto 0;
+}
+.section__chapo { text-align: center; max-width: 620px; margin: 1.1rem auto 2.5rem; opacity: .9; }
+
+/* Section « Le groupe » : plus d'air entre le titre, la barre cuivre et le contenu */
+#groupe .titre-section { margin-bottom: 3rem; }
+#groupe .titre-section::after { margin-top: 1.6rem; }
+
+/* ====================================================================
+   LE GROUPE
+   ==================================================================== */
+
+.groupe { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+.groupe__texte p { margin: 0 0 1.1rem; }
+.groupe__texte p:first-child::first-letter {
+  font-family: var(--police-titre);
+  font-size: 3.2rem; float: left; line-height: .8;
+  padding: .1em .12em 0 0; color: var(--couleur-accent);
+}
+.groupe__photo { margin: 0; }
+.groupe__photo img {
+  width: 100%; border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  aspect-ratio: 4 / 3; object-fit: cover;
+}
+.groupe__photo figcaption {
+  text-align: center; font-size: .9rem; margin-top: 1.3rem;
+  color: var(--couleur-orange); font-weight: 600;
+}
+
+/* ====================================================================
+   LES MUSICIENS
+   ==================================================================== */
+
+/* Flex + justify-content: center -> la dernière rangée incomplète
+   (ici les 3 derniers musiciens) se retrouve centrée au lieu d'être
+   collée à gauche. */
+.grille-musiciens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.carte-musicien {
+  flex: 0 1 240px;   /* largeur fixe : ne s'étire pas, donc reste centrée */
+  background: var(--creme-doux);
+  color: var(--couleur-brun-texte);
+  border-radius: var(--rayon);
+  overflow: hidden;
+  box-shadow: var(--ombre);
+  transition: transform .15s ease;
+}
+.carte-musicien:hover { transform: translateY(-4px); }
+.carte-musicien__photo {
+  width: 100%; aspect-ratio: 1 / 1; object-fit: cover;
+  object-position: center 25%;   /* par défaut : favorise le haut (visages) */
+  background: var(--couleur-cuivre);
+}
+.carte-musicien__corps { padding: 1rem 1.1rem 1.3rem; }
+.carte-musicien__prenom {
+  font-family: var(--police-titre);
+  font-size: 1.5rem; margin: 0 0 .1rem;
+  color: var(--couleur-accent);
+}
+.carte-musicien__instrument {
+  font-weight: 700; font-size: .92rem;
+  color: var(--couleur-orange);
+  text-transform: uppercase; letter-spacing: .05em;
+  margin: 0;
+}
+.carte-musicien__phrase {
+  margin: .8rem 0 0; font-size: .95rem; font-style: italic;
+  border-top: 1px solid rgba(99,43,24,.15); padding-top: .8rem;
+}
+
+/* Vignette de secours quand la photo n'existe pas encore */
+.photo-remplacement {
+  width: 100%; aspect-ratio: 1 / 1;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--police-titre);
+  color: var(--creme-doux);
+  font-size: 3.5rem;
+  background: linear-gradient(145deg, var(--couleur-cuivre), var(--couleur-orange));
+}
+.photo-remplacement--large { aspect-ratio: 4 / 3; font-size: 2rem; text-align: center; padding: 1rem; }
+
+/* ====================================================================
+   PROCHAINES DATES
+   ==================================================================== */
+
+.liste-dates { display: grid; gap: 1.2rem; max-width: 760px; margin: 0 auto; }
+.carte-date {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem;
+  background: var(--creme-doux);
+  border-left: 6px solid var(--couleur-accent);
+  border-radius: var(--rayon);
+  padding: 1.2rem 1.4rem;
+  box-shadow: var(--ombre);
+}
+.carte-date__jour {
+  text-align: center; min-width: 76px;
+  font-family: var(--police-titre); color: var(--couleur-accent);
+  line-height: 1;
+}
+.carte-date__num { display: block; font-size: 2.6rem; }
+.carte-date__mois { display: block; font-size: 1rem; text-transform: uppercase; color: var(--couleur-orange); }
+.carte-date__infos { flex: 1 1 240px; }
+.carte-date__lieu { font-family: var(--police-titre); font-size: 1.4rem; margin: 0 0 .2rem; }
+.carte-date__meta { margin: 0; font-size: .95rem; }
+.carte-date__meta a { font-weight: 700; }
+.badge {
+  display: inline-block; font-weight: 800; font-size: .8rem;
+  text-transform: uppercase; letter-spacing: .05em;
+  padding: .25em .8em; border-radius: 999px;
+  background: var(--couleur-cuivre); color: var(--couleur-fond-sombre);
+}
+.badge--note { background: transparent; color: var(--couleur-brun-texte); font-weight: 600; text-transform: none; opacity: .75; }
+
+.aucune-date {
+  text-align: center; font-size: 1.15rem;
+  background: var(--creme-doux); border: 2px dashed var(--couleur-cuivre);
+  border-radius: var(--rayon); padding: 2rem; max-width: 560px; margin: 0 auto;
+}
+
+/* ====================================================================
+   REPORTAGES
+   ==================================================================== */
+
+.liste-reportages { display: grid; gap: 2.5rem; }
+.reportage__entete { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin-bottom: 1rem; }
+.reportage__titre { font-size: 1.9rem; color: var(--couleur-accent); margin: 0; }
+.reportage__date { font-weight: 700; color: var(--couleur-orange); }
+
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: .8rem;
+}
+.galerie__item {
+  border: none; padding: 0; margin: 0; cursor: pointer;
+  border-radius: 10px; overflow: hidden; background: var(--couleur-cuivre);
+  aspect-ratio: 1 / 1;
+}
+.galerie__item img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+.galerie__item:hover img { transform: scale(1.06); }
+
+.reportage__vide { font-style: italic; opacity: .7; }
+
+/* Vidéos : bloc centré au milieu, format agrandi */
+.galerie-videos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centre les vidéos au milieu de la page */
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.video-item {
+  margin: 0;
+  width: 100%;
+  max-width: 380px;         /* ~1,5x la taille précédente (~250px) */
+  text-align: center;
+}
+.galerie-videos video,
+.galerie-videos iframe {
+  width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: none;
+  background: #000;
+}
+.video-legende {
+  margin-top: .7rem;
+  font-style: italic;
+  color: var(--couleur-brun-texte);
+  font-size: 1rem;
+}
+
+/* ====================================================================
+   ÉVÉNEMENTS PRIVÉS
+   ==================================================================== */
+
+.prive { text-align: center; }
+.prive__texte { font-size: 1.15rem; max-width: 640px; margin: 0 auto 1.5rem; }
+.prive__liste {
+  list-style: none; padding: 0; margin: 0 auto 2rem;
+  display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center;
+}
+.prive__liste li {
+  background: rgba(255,236,209,.18);
+  border: 1px solid rgba(255,236,209,.5);
+  border-radius: 999px; padding: .4em 1.1em; font-weight: 700;
+}
+
+/* ====================================================================
+   CONTACT
+   ==================================================================== */
+
+.contact__mail { text-align: center; font-size: 1.25rem; margin: 0 0 2rem; }
+.contact__mail a { font-weight: 800; }
+.contact__placeholder {
+  display: inline-block;
+  background: var(--couleur-cuivre); color: var(--couleur-fond-sombre);
+  font-weight: 800; padding: .3em .8em; border-radius: 8px;
+}
+
+.formulaire {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  background: var(--creme-doux); padding: 1.6rem; border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+.champ { display: flex; flex-direction: column; gap: .3rem; }
+.champ--large { grid-column: 1 / -1; }
+.champ label { font-weight: 700; font-size: .9rem; }
+.champ input, .champ select, .champ textarea {
+  font-family: var(--police-texte); font-size: 1rem;
+  padding: .7em .8em; border: 2px solid rgba(99,43,24,.2);
+  border-radius: 10px; background: #fff; color: var(--couleur-brun-texte);
+}
+.champ textarea { resize: vertical; }
+.formulaire .bouton { grid-column: 1 / -1; justify-self: start; }
+.formulaire__aide { grid-column: 1 / -1; margin: 0; font-size: .85rem; opacity: .7; }
+
+/* ====================================================================
+   PIED DE PAGE
+   ==================================================================== */
+
+.pied { background: var(--couleur-fond-sombre); color: var(--texte-sur-sombre); padding: 3rem 0 2rem; text-align: center; }
+.pied__nom { font-family: var(--police-titre); font-size: 1.8rem; color: var(--couleur-cuivre); margin: 0 0 .4rem; }
+.pied__mail a { color: var(--texte-sur-sombre); }
+.pied__reseaux { list-style: none; display: flex; gap: 1rem; justify-content: center; padding: 0; margin: 1.2rem 0; }
+.pied__reseaux a {
+  display: flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,236,209,.12); color: var(--couleur-cuivre);
+  transition: background-color .15s ease;
+}
+.pied__reseaux a:hover { background: var(--couleur-cuivre); color: var(--couleur-fond-sombre); }
+.pied__reseaux svg { width: 22px; height: 22px; fill: currentColor; }
+.pied__copyright { font-size: .85rem; opacity: .7; margin: .5rem 0 0; }
+
+/* ====================================================================
+   LIGHTBOX (visionneuse photo)
+   ==================================================================== */
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(0, 18, 31, .92);
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem;
+}
+.lightbox[hidden] { display: none; }
+.lightbox__figure { margin: 0; max-width: 90vw; max-height: 86vh; text-align: center; }
+.lightbox__figure img { max-width: 90vw; max-height: 80vh; object-fit: contain; border-radius: 8px; }
+.lightbox__figure figcaption { color: var(--creme-doux); margin-top: .8rem; }
+.lightbox__fermer {
+  position: absolute; top: 1rem; right: 1.2rem;
+  background: none; border: none; color: var(--creme-doux);
+  font-size: 2.6rem; line-height: 1; cursor: pointer;
+}
+.lightbox__nav {
+  background: rgba(255,236,209,.12); border: none; color: var(--creme-doux);
+  font-size: 2.4rem; width: 56px; height: 56px; border-radius: 50%;
+  cursor: pointer; flex: 0 0 auto; transition: background-color .15s ease;
+}
+.lightbox__nav:hover { background: var(--couleur-cuivre); color: var(--couleur-fond-sombre); }
+.lightbox__nav--prec { margin-right: 1rem; }
+.lightbox__nav--suiv { margin-left: 1rem; }
+
+/* ====================================================================
+   RESPONSIVE (MOBILE)
+   Le site est d'abord pensé pour mobile ; ici on adapte au-dessus.
+   ==================================================================== */
+
+@media (min-width: 760px) {
+  .groupe { grid-template-columns: 1.1fr 1fr; gap: 3rem; }
+}
+
+@media (max-width: 860px) {
+  /* Menu : on passe au hamburger */
+  .nav__burger { display: flex; }
+  .nav__liens {
+    position: fixed; top: var(--hauteur-menu); left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--couleur-fond-sombre);
+    padding: .5rem 0 1rem;
+    transform: translateY(-120%);
+    transition: transform .28s ease;
+    box-shadow: 0 12px 24px rgba(0,36,61,.35);
+    max-height: calc(100svh - var(--hauteur-menu)); overflow-y: auto;
+  }
+  .nav__liens.est-ouvert { transform: translateY(0); }
+  .nav__liens li { width: 100%; }
+  .nav__liens a { display: block; padding: .9rem 1.5rem; border-bottom: 1px solid rgba(255,236,209,.08); }
+  .nav__cta { margin: .6rem 1.5rem 0; text-align: center; }
+}
+
+@media (max-width: 560px) {
+  body { font-size: 1rem; }
+  .formulaire { grid-template-columns: 1fr; padding: 1.1rem; }
+  .carte-date { flex-direction: row; }
+  .lightbox { padding: 1rem; }
+  .lightbox__nav { width: 46px; height: 46px; font-size: 2rem; }
+}
+
+/* Respecte le réglage « réduire les animations » du système */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
+}

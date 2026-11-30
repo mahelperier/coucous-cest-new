@@ -1,0 +1,7 @@
+# Fichiers système macOS / éditeurs (inutiles sur GitHub)
+.DS_Store
+Thumbs.db
+*~
+
+# Configuration locale de l'outil (serveur de prévisualisation)
+.claude/
