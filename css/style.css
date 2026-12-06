@@ -140,10 +140,7 @@ textarea:focus-visible {
 .nav__logo-img {
   display: block;
   height: 38px;
-  aspect-ratio: 182 / 220;
-  background-color: var(--couleur-cuivre);
-  -webkit-mask: url("../assets/images/logo/logo.png") center / contain no-repeat;
-          mask: url("../assets/images/logo/logo.png") center / contain no-repeat;
+  width: auto;
 }
 .nav__nom {
   font-family: var(--police-titre);
