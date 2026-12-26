@@ -81,6 +81,18 @@ const REPORTAGES = [
         fichier: "cafe-martel-2026.mp4",
         apercu: "apercu-video.jpg",
         legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      },
+  {
+    titre: "Répétitions",
+    date: " ",
+    dateTexte: "2026",
+    dossier: "Répéitions",
+    photos: [],
+    videos: [
+      {
+        fichier: "cafe-martel-2026.mp4",
+        apercu: "apercu-video.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       }
     ]
   }
