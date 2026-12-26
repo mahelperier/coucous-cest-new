@@ -28,8 +28,17 @@ const CONCERTS = [
     adresse: "Place du Marché, 34200 Sète",
     prix:    "Gratuit",
     note:    ""
-  }
+  },
 
+    {
+    date:    "2027-04-20",
+    heure:   "17h00",
+    lieu:    "Gamm Vert",
+    ville:   "voiron",
+    adresse: "Magasin Gamm vert ",
+    prix:    "Gratuit",
+    note:    ""
+  }
   /* , {
     date:    "2027-07-14",
     heure:   "11h00",
