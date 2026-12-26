@@ -76,7 +76,7 @@ const REPORTAGES = [
     dateTexte: "mars 2026",
     dossier: "cafe-martel-voiron",
     photos: [],
-    videos: [
+videos: [
       {
         fichier: "cafe-martel-2026.mp4",
         apercu: "apercu-video.jpg",
@@ -88,7 +88,7 @@ const REPORTAGES = [
     dateTexte: "2026",
     dossier: "Répéitions",
     photos: [],
-    videos: [
+    videos: [IMG_2932.mov;IMG_4772.mov]
       {
         fichier: "cafe-martel-2026.mp4",
         apercu: "apercu-video.jpg",
