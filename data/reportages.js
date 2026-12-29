@@ -69,9 +69,9 @@ const REPORTAGES = [
     videos: []
   },
   {
-    titre: "Festival de jazz de Voiron",
-    date: "2026-03-01",
-    dateTexte: "mars 2026",
+    titre: "Devant l'absynthe",
+    date: "2026-06-26",
+    dateTexte: "26 Juin 2026",
     dossier: "festival-jazz-voiron",
     photos: [],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
     videos: []       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
