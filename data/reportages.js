@@ -33,16 +33,16 @@
 
 const REPORTAGES = [
   {
-    titre: "Livres à vous",
+    titre: "Livres à vous : Sur les quais de la gare de Voiron",
     date: "2026-11-17",
     dateTexte: "17 novembre 2026",
     dossier: "livre-a-vous",
     photos: [],      // ex. ["01.jpg", "02.jpg"]
     videos: [
       {
-        fichier: "Livres à vous 1.mp4",
+        fichier: "Livres à vous 1.mp4","Livres à vous 2.mp4","Livres à vous 3.mp4"
         apercu: "apercu-video.jpg",
-        legende: "Dans le froid pour présenter le festival Livres à vous à Voiron sur le quai de la gare"
+        legende: "Dans le froid pour présenter le festival "Livres à vous" à Voiron sur le quai de la gare"
       }
     ]
   },
