@@ -43,8 +43,7 @@ const REPORTAGES = [
         fichier: "Livres à vous 1.mp4",
         apercu: "apercu-video.jpg",
         legende: "Dans le froid pour présenter le festival Livres à vous à Voiron sur le quai de la gare"
-      }
-    ],[
+      },
       {
         fichier: "Livres à vous 2.mp4",
         apercu: "apercu-video.jpg",
