@@ -82,8 +82,6 @@ videos: [
         apercu: "apercu-video.jpg",
         legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       },
- 
-      }
     ]
   }
 ];
