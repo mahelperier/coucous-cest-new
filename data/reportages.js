@@ -69,7 +69,7 @@ const REPORTAGES = [
     videos: []
   },
   {
-    titre: "Devant l'absynthe",
+    titre: "Devant l'absinthe",
     date: "2026-06-26",
     dateTexte: "26 Juin 2026",
     dossier: "devant-l-absynthe",
