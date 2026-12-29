@@ -83,5 +83,19 @@ videos: [
         legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       },
     ]
+  },
+{
+    titre: "Répétitions",
+    date: "2026-05-29",
+    dateTexte: "juillet 2026",
+    dossier: "Répétitions",
+    photos: [],
+videos: [
+      {
+        fichier: "WIDQ8716.MP4",
+        apercu: "NWBN6492.JPEG",
+        legende: "Répétitions test"
+      },
+    ]
   }
 ];
