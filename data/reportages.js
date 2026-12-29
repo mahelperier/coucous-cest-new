@@ -33,7 +33,7 @@
 
 const REPORTAGES = [
   {
-    titre: "Livre à vous",
+    titre: "Livres à vous",
     date: "2026-11-17",
     dateTexte: "17 novembre 2026",
     dossier: "livre-a-vous",
