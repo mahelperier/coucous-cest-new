@@ -74,7 +74,13 @@ const REPORTAGES = [
     dateTexte: "26 Juin 2026",
     dossier: "devant-l-absynthe",
     photos: ["Dev Absynthe 1.JPG","Dev Absynthe 2.JPG"],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
-    videos: []       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
+    videos: [
+      {
+        fichier: "Dev Absynthe.MP4",
+        apercu: "apercu-video.jpg",
+        legende: "Jouer devant alors que l'Absinthe était fermé"
+      },
+    ]       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
   },
   {
     titre: "Café Martel pour le festival de Jazz de Voiron",
