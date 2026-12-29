@@ -73,7 +73,7 @@ const REPORTAGES = [
     date: "2026-06-26",
     dateTexte: "26 Juin 2026",
     dossier: "devant-l-absynthe",
-    photos: ["dev Absynthe 1.jpg","dev Absynthe 2.jpg"],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
+    photos: ["Dev Absynthe 1.jpg","Dev Absynthe 2.jpg"],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
     videos: []       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
   },
   {
