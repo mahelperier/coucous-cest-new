@@ -61,9 +61,9 @@ const REPORTAGES = [
     ]
   },
   {
-    titre: "Cross de Monteux",
-    date: "2026-06-01",
-    dateTexte: "juin 2026",
+    titre: "Cross de Montaud",
+    date: "2026-04-04",
+    dateTexte: "4 Avril 2026",
     dossier: "cross-de-monteux",
     photos: [],
     videos: []
@@ -77,9 +77,9 @@ const REPORTAGES = [
     videos: []       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
   },
   {
-    titre: "Café Martel à Voiron",
-    date: "2026-03-21",
-    dateTexte: "mars 2026",
+    titre: "Café Martel pour le festival de Jazz de Voiron",
+    date: "2026-03-19",
+    dateTexte: "19 Mars 2026",
     dossier: "cafe-martel-voiron",
     photos: [],
 videos: [
