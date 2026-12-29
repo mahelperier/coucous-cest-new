@@ -47,7 +47,7 @@ const REPORTAGES = [
       {
         fichier: "Livres à vous 2.mp4",
         apercu: "apercu-video.jpg",
-        legende: "."
+        legende: "Mais on nous a offert le café"
       }
     ]
   },
