@@ -72,8 +72,8 @@ const REPORTAGES = [
     titre: "Devant l'absynthe",
     date: "2026-06-26",
     dateTexte: "26 Juin 2026",
-    dossier: "festival-jazz-voiron",
-    photos: [],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
+    dossier: "devant-l-absynthe",
+    photos: ["dev Absynthe 1.jpg","dev Absynthe 2.jpg"],      // ex. ["01.jpg", "02.jpg", "03.jpg"]
     videos: []       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
   },
   {
