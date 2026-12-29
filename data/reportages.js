@@ -38,7 +38,13 @@ const REPORTAGES = [
     dateTexte: "17 novembre 2026",
     dossier: "livre-a-vous",
     photos: [],      // ex. ["01.jpg", "02.jpg"]
-    videos: []
+    videos: [
+      {
+        fichier: "Livres à vous 1.mp4","Livres à vous 2.mp4","Livres à vous 3.mp4",
+        apercu: "apercu-video.jpg",
+        legende: "Dans le froid pour présenter le festival Livres à vous à Voiron sur le quai de la gare"
+      }
+    ]
   },
   {
     titre: "Fête de la musique",
