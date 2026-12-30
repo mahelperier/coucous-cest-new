@@ -29,7 +29,7 @@ const MUSICIENS = [
   {
     prenom: "Michel",
     instrument: "Trompette, trombone, soubassophone",
-    photo: "michel.jpg",
+    photo: "Michel2.jpg",
     phrase: "Ce groupe est devenu une véritable famille pour moi, tant de moments musicaux incroyables déjà vécus qui enrichissent chaque nouveau concert d'une ambiance tellement unique et magique ! ",
     cadrage: "45% 20%"
   },
