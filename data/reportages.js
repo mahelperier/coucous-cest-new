@@ -187,6 +187,16 @@ videos: [
         fichier: "Martell 17.MP4",
         apercu: "PhotoM 17.jpg",
         legende: "Orchestre au complet"
+      },  
+   {
+        fichier: "Martell 19.MP4",
+        apercu: "PhotoM 19.jpg",
+        legende: "Les meilleurs"
+      },  
+   {
+        fichier: "Martell 20.MP4",
+        apercu: "PhotoM 20.jpg",
+        legende: "Hello Dolly"
       }, 
    {
         fichier: "Martell 18.MP4",
