@@ -59,19 +59,19 @@ const REPORTAGES = [
   {
     titre: "Fête de la musique",
     date: "2026-06-21",
-    dateTexte: "juin 2026",
+    dateTexte: "21 juin 2026",
     dossier: "fete-de-la-musique",
  photos: ["Fete 1.JPEG","Fete 10.JPG", "Fete 11.JPEG", "Fete 12.JPG","Fete 13.JPEG","Fete 2.JPG","Fete 3.JPEG","Fete 4.JPEG","Fete 5.JPEG","Fete 6.JPEG","Fete 7.JPEG","Fete 8.JPEG","Fete 9.JPEG" ],
     videos: [
       {
         fichier: "Fete A.MP4",
         apercu: "Photo A.jpg",
-        legende: "Sous le soleil de juin, on a mis l'ambiance sur la place — merci à tous ceux qui ont dansé avec nous !"
+        legende: "Sous le soleil de juin, on a mis l'ambiance sur la place!"
       },
        {
         fichier: "Fete B.MP4",
         apercu: "Photo B.jpg",
-        legende: "Sous le soleil de juin, on a mis l'ambiance sur la place — merci à tous ceux qui ont dansé avec nous !"
+        legende: "merci à tous ceux qui ont dansé avec nous !"
       }
     ]
   },
