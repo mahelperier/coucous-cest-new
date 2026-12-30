@@ -49,17 +49,20 @@ const REPORTAGES = [
       {
         fichier: "Livres à vous 1.mp4",
         apercu: "Livres à vous A.jpg",
-        legende: "Dans le froid pour présenter le festival Livres à vous à Voiron sur le quai de la gare"
+        legende: "Dans le froid pour présenter le festival Livres à vous à Voiron sur le quai de la gare",
+        orientation: "portrait"
       },
       {
         fichier: "Livres à vous 2.mp4",
         apercu: "Livres à vous B.jpg",
-        legende: "Le café était offert"
+        legende: "Le café était offert",
+        orientation: "portrait"
       },
       {
         fichier: "Livres à vous 3.mp4",
         apercu: "Livres à vous C.jpg",
-        legende: "Un plaisir de propager de la bonne humeur"
+        legende: "Un plaisir de propager de la bonne humeur",
+        orientation: "portrait"
       }
     ]
   },
