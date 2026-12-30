@@ -48,6 +48,11 @@ const REPORTAGES = [
         fichier: "Livres à vous 2.mp4",
         apercu: "Livres à vous B.jpg",
         legende: "Le café était offert"
+      },
+      {
+        fichier: "Livres à vous 3.mp4",
+        apercu: "Livres à vous C.jpg",
+        legende: "Un plaisir de propager de la bonne humeur"
       }
     ]
   },
