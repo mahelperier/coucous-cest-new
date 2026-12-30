@@ -143,6 +143,41 @@ videos: [
         fichier: "Martell 9.MP4",
         apercu: "PhotoM 9.jpg",
         legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 10.MP4",
+        apercu: "PhotoM 10.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 11.MP4",
+        apercu: "PhotoM 11.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 12.MP4",
+        apercu: "PhotoM 12.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 13.MP4",
+        apercu: "PhotoM 13.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 14.MP4",
+        apercu: "PhotoM 14.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 17.MP4",
+        apercu: "PhotoM 17.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 18.MP4",
+        apercu: "PhotoM 18.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       },
     ]
   },
