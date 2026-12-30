@@ -73,6 +73,6 @@ const MUSICIENS = [
     instrument: "Soubassophone",
     photo: "bruno.jpg",
     cadrage: "35% 88%",
-    phrase: "Je ne savais pas jouer de cuivre en novembre 2025, jusqu'à ce que j'écoute une répétition de l'orchestre Coucous c'est New et que Michel me prête un soubassophone en m'expliquant comment ça marchait. Le 21 mars suivant, je jouais avec eux au café Martel."
+    phrase: "Je ne savais pas jouer de cuivre en novembre 2025, jusqu'à ce que j'écoute une répétition de l'orchestre Coucou c'est New et que Michel me prête un soubassophone en m'expliquant comment ça marchait. Le 21 mars suivant, je jouais avec eux au café Martel."
   }
 ];
