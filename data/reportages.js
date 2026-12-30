@@ -107,7 +107,7 @@ videos: [
       {
         fichier: "Martell 1.MP4",
         apercu: "PhotoM 1.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Solo de soubassophone!"
       }, 
    {
         fichier: "Martell 2.MP4",
@@ -117,6 +117,31 @@ videos: [
    {
         fichier: "Martell 4.MP4",
         apercu: "PhotoM 4.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 5.MP4",
+        apercu: "PhotoM 5.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 6.MP4",
+        apercu: "PhotoM 6.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 7.MP4",
+        apercu: "PhotoM 7.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 8.MP4",
+        apercu: "PhotoM 8.jpg",
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+      }, 
+   {
+        fichier: "Martell 9.MP4",
+        apercu: "PhotoM 9.jpg",
         legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       },
     ]
