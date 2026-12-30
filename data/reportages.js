@@ -87,7 +87,7 @@ const REPORTAGES = [
     videos: [
       {
         fichier: "Dev Absynthe.MP4",
-        apercu: "apercu-video.jpg",
+        apercu: "Dev Absynthe 1.JPG",
         legende: "Jouer devant alors que l'Absinthe était fermé"
       },
     ]       // ex. [{ fichier: "concert.mp4", apercu: "apercu.jpg" }]
