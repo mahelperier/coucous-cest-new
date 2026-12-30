@@ -117,67 +117,67 @@ videos: [
    {
         fichier: "Martell 4.MP4",
         apercu: "PhotoM 4.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Michel à la trompette et Pierre à la clarinette"
       }, 
    {
         fichier: "Martell 5.MP4",
         apercu: "PhotoM 5.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Les souffleurs"
       }, 
    {
         fichier: "Martell 6.MP4",
         apercu: "PhotoM 6.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Pierre à la clarinette et quelques basses"
       }, 
    {
         fichier: "Martell 7.MP4",
         apercu: "PhotoM 7.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Bernard au saxo"
       }, 
    {
         fichier: "Martell 8.MP4",
         apercu: "PhotoM 8.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Michel au porte voix"
       }, 
    {
         fichier: "Martell 9.MP4",
         apercu: "PhotoM 9.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Les feuilles mortes"
       }, 
    {
         fichier: "Martell 10.MP4",
         apercu: "PhotoM 10.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Mike the knife"
       }, 
    {
         fichier: "Martell 11.MP4",
         apercu: "PhotoM 11.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Solo de clarinette et de saxo"
       }, 
    {
         fichier: "Martell 12.MP4",
         apercu: "PhotoM 12.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Bernard au saxo et Gilles au banjo"
       }, 
    {
         fichier: "Martell 13.MP4",
         apercu: "PhotoM 13.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Bruno au soubassophone"
       }, 
    {
         fichier: "Martell 14.MP4",
         apercu: "PhotoM 14.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Jean en Solo à la Wash Board"
       }, 
    {
         fichier: "Martell 17.MP4",
         apercu: "PhotoM 17.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Orchestre au complet"
       }, 
    {
         fichier: "Martell 18.MP4",
         apercu: "PhotoM 18.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "UEt le dernier morceau"
       },
     ]
   },
