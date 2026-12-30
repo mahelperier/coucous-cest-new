@@ -102,11 +102,11 @@ const REPORTAGES = [
     date: "2026-03-19",
     dateTexte: "19 Mars 2026",
     dossier: "cafe-martel-voiron",
-    photos: [],
+    photos: ["Martell A.JPG","Martell B.JPG"],
 videos: [
       {
-        fichier: "cafe-martel-2026.mp4",
-        apercu: "apercu-video.jpg",
+        fichier: "Martell 1.mp4",
+        apercu: "PhotoM 1.jpg",
         legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       },
     ]
