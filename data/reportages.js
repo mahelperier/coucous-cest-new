@@ -41,13 +41,13 @@ const REPORTAGES = [
     videos: [
       {
         fichier: "Livres à vous 1.mp4",
-        apercu: "apercu-video.jpg",
+        apercu: "Livres à vous A",
         legende: "Dans le froid pour présenter le festival Livres à vous à Voiron sur le quai de la gare"
       },
       {
         fichier: "Livres à vous 2.mp4",
         apercu: "apercu-video.jpg",
-        legende: "Mais on nous a offert le café"
+        legende: "Le café était offert"
       }
     ]
   },
