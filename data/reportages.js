@@ -79,9 +79,23 @@ const REPORTAGES = [
     titre: "Cross de Montaud",
     date: "2026-04-04",
     dateTexte: "4 Avril 2026",
-    dossier: "cross-de-monteux",
-    photos: [],
-    videos: []
+    dossier: "cross-montaud",
+    photos: ["Montaud 1.jpeg"],
+    videos: [
+      {
+        fichier: "Montaud A.mp4",
+        apercu: "Montaud Aap.jpg",
+        legende: "Jouer devant des traileurs"
+      }, {
+        fichier: "Montaud B.mp4",
+        apercu: "Montaud Bap.jpg",
+        legende: "Heureusement que nous avions notre public"
+      }, {
+        fichier: "Montaud C.mp4",
+        apercu: "Montaud Cap.jpg",
+        legende: "Toujours un plaisir de jouer ensemble"
+      },
+    ]
   },
   {
     titre: "Devant l'absinthe",
