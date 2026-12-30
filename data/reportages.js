@@ -65,12 +65,12 @@ const REPORTAGES = [
     videos: [
       {
         fichier: "Fete A.MP4",
-        apercu: "apercu-video.jpg",
+        apercu: "Photo A.jpg",
         legende: "Sous le soleil de juin, on a mis l'ambiance sur la place — merci à tous ceux qui ont dansé avec nous !"
       },
        {
         fichier: "Fete B.MP4",
-        apercu: "apercu-video.jpg",
+        apercu: "Photo B.jpg",
         legende: "Sous le soleil de juin, on a mis l'ambiance sur la place — merci à tous ceux qui ont dansé avec nous !"
       }
     ]
