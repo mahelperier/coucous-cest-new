@@ -191,21 +191,26 @@ videos: [
    {
         fichier: "Martell 18.MP4",
         apercu: "PhotoM 18.jpg",
-        legende: "UEt le dernier morceau"
+        legende: "Et le dernier morceau"
       },
     ]
   },
 {
     titre: "Répétitions",
     date: "2026-05-29",
-    dateTexte: "juillet 2026",
+    dateTexte: "2025-2026",
     dossier: "Répétitions",
     photos: [],
 videos: [
       {
-        fichier: "WIDQ8716.MP4",
-        apercu: "NWBN6492.JPEG",
-        legende: "Répétitions test"
+        fichier: "Repet 1.mp4",
+        apercu: "Repet 1ap.jpg",
+        legende: "Répétition au conservatoire"
+      },
+      {
+        fichier: "Repet 2.mp4",
+        apercu: "Repet 2ap.jpg",
+        legende: "Banjo et guitare à la maison"
       },
     ]
   }
