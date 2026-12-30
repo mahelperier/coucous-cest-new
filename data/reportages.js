@@ -61,7 +61,7 @@ const REPORTAGES = [
     date: "2026-06-21",
     dateTexte: "juin 2026",
     dossier: "fete-de-la-musique",
-    photos: [],
+ photos: ["Fete 1.JPEG","Fete 10.JPG", "Fete 11.JPEG", "Fete 12.JPG","Fete 13.JPEG","Fete 2.JPG","Fete 3.JPEG","Fete 4.JPEG","Fete 5.JPEG","Fete 6.JPEG","Fete 7.JPEG","Fete 8.JPEG","Fete 9.JPEG" ],
     videos: [
       {
         fichier: "fete-musique-2026.mp4",
