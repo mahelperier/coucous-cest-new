@@ -26,6 +26,13 @@
                      { fichier: "nom.mp4", apercu: "apercu.jpg",
                        legende: "Super ambiance ce jour-là !" }
 
+               ORIENTATION : par défaut une vidéo s'affiche en PAYSAGE
+               (horizontal). Pour une vidéo filmée en PORTRAIT (téléphone
+               tenu à la verticale), ajoute  orientation: "portrait"  pour
+               éviter les bandes noires sur les côtés, ex :
+                     { fichier: "nom.mp4", apercu: "apercu.jpg",
+                       orientation: "portrait" }
+
    ⚠️ Vidéos : GitHub refuse les fichiers de plus de 100 Mo. Pense à
    compresser les vidéos de téléphone avant de les mettre, ou mets-les
    sur YouTube et utilise le lien (voir le README).

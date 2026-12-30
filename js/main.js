@@ -277,6 +277,8 @@
   function construireVideo(v, ev) {
     const figure = document.createElement("figure");
     figure.className = "video-item";
+    // Vidéo filmée en portrait : cadre vertical pour éviter les bandes noires.
+    if (v.orientation === "portrait") figure.classList.add("video-item--portrait");
 
     let media;
     if (v.youtube) {

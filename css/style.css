@@ -449,6 +449,11 @@ textarea:focus-visible {
   width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; border: none;
   background: #000;
 }
+/* Vidéos filmées en portrait (verticales) : cadre vertical, plus étroit,
+   pour éviter les bandes noires. Ajoute orientation: "portrait" dans
+   data/reportages.js ; le paysage reste le format par défaut. */
+.video-item--portrait { max-width: 240px; }
+.video-item--portrait video { aspect-ratio: 9 / 16; }
 .video-legende {
   margin-top: .7rem;
   font-style: italic;
