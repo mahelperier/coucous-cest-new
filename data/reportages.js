@@ -36,7 +36,7 @@ const REPORTAGES = [
     titre: "Livres à vous : Sur les quais de la gare de Voiron",
     date: "2026-11-17",
     dateTexte: "17 novembre 2026",
-    dossier: "livre-a-vous",
+    dossier: "livres-a-vous",
     photos: [],      // ex. ["01.jpg", "02.jpg"]
     videos: [
       {
