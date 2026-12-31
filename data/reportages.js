@@ -132,13 +132,13 @@ videos: [
       {
         fichier: "Martell 1.MP4",
         apercu: "PhotoM 1.jpg",
-        legende: "Solo de soubassophone!"
+        legende: "Solo de soubassophone!",
+         orientation: "portrait"
       }, 
    {
         fichier: "Martell 2.MP4",
         apercu: "PhotoM 2.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !",
-        orientation: "portrait"
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
       }, 
    {
         fichier: "Martell 4.MP4",
