@@ -81,7 +81,8 @@ const REPORTAGES = [
        {
         fichier: "Fete B.MP4",
         apercu: "Photo B.jpg",
-        legende: "merci à tous ceux qui ont dansé avec nous !"
+        legende: "merci à tous ceux qui ont dansé avec nous !",
+          orientation: "portrait"
       }
     ]
   },
@@ -136,7 +137,8 @@ videos: [
    {
         fichier: "Martell 2.MP4",
         apercu: "PhotoM 2.jpg",
-        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !"
+        legende: "Une belle soirée au café Martel, ravis de vous avoir fait découvrir nos sonorités New Orleans !",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 4.MP4",
@@ -146,7 +148,8 @@ videos: [
    {
         fichier: "Martell 5.MP4",
         apercu: "PhotoM 5.jpg",
-        legende: "Les souffleurs"
+        legende: "Les souffleurs",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 6.MP4",
@@ -156,12 +159,14 @@ videos: [
    {
         fichier: "Martell 7.MP4",
         apercu: "PhotoM 7.jpg",
-        legende: "Bernard au saxo"
+        legende: "Bernard au saxo",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 8.MP4",
         apercu: "PhotoM 8.jpg",
-        legende: "Michel au porte voix"
+        legende: "Michel au porte voix",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 9.MP4",
@@ -171,32 +176,38 @@ videos: [
    {
         fichier: "Martell 10.MP4",
         apercu: "PhotoM 10.jpg",
-        legende: "Mike the knife"
+        legende: "Mike the knife",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 11.MP4",
         apercu: "PhotoM 11.jpg",
-        legende: "Solo de clarinette et de saxo"
+        legende: "Solo de clarinette et de saxo",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 12.MP4",
         apercu: "PhotoM 12.jpg",
-        legende: "Bernard au saxo et Gilles au banjo"
+        legende: "Bernard au saxo et Gilles au banjo",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 13.MP4",
         apercu: "PhotoM 13.jpg",
-        legende: "Bruno au soubassophone"
+        legende: "Bruno au soubassophone",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 14.MP4",
         apercu: "PhotoM 14.jpg",
-        legende: "Jean en Solo à la Wash Board"
+        legende: "Jean en Solo à la Wash Board",
+        orientation: "portrait"
       }, 
    {
         fichier: "Martell 17.MP4",
         apercu: "PhotoM 17.jpg",
-        legende: "Orchestre au complet"
+        legende: "Orchestre au complet",
+        orientation: "portrait"
       },  
    {
         fichier: "Martell 19.MP4",
